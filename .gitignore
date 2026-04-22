@@ -1,0 +1,16 @@
+# PyCharm / IDE files
+.idea/
+*.iml
+out/
+gen/
+
+# Data files
+data/*.csv
+*.csv
+
+# Python environment / cache
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
